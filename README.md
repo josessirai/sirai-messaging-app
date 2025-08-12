@@ -134,6 +134,51 @@ The app runs on `http://localhost:3000` by default.
 - Edge
 - Mobile browsers (iOS Safari, Chrome Mobile)
 
+## Sharing & Collaboration
+
+### Sharing via GitHub
+
+1. **Create a GitHub repository:**
+   - Go to [GitHub.com](https://github.com) and create a new repository
+   - Name it "sirai-messaging-app" or any name you prefer
+   - Don't initialize with README (since we already have one)
+
+2. **Push your code to GitHub:**
+   ```bash
+   git remote add origin https://github.com/YOUR-USERNAME/sirai-messaging-app.git
+   git branch -M main
+   git push -u origin main
+   ```
+
+3. **Share the repository URL with others**
+
+### Sharing via ZIP file
+
+1. **Create a ZIP archive:**
+   - Select all project files (except node_modules)
+   - Right-click and "Send to > Compressed folder"
+   - Share the ZIP file via email, cloud storage, etc.
+
+2. **Recipients can:**
+   - Extract the ZIP file
+   - Run `npm install` to install dependencies
+   - Follow the setup instructions above
+
+### Live Demo Sharing
+
+For a live demo that others can access:
+
+1. **Deploy to cloud platforms:**
+   - [Heroku](https://heroku.com) (free tier available)
+   - [Railway](https://railway.app)
+   - [Render](https://render.com)
+   - [Vercel](https://vercel.com)
+
+2. **Local network sharing:**
+   - Run the app with `npm start`
+   - Find your local IP address
+   - Others on the same network can access via `http://YOUR-IP:3000`
+
 ## Contributing
 
 1. Fork the repository
