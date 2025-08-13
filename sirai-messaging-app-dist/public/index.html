@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sirai - Real-time Messaging</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Login Screen -->
+    <div id="loginScreen" class="login-screen">
+        <div class="login-container">
+            <div class="logo">
+                <h1>Sirai</h1>
+                <p>Connect and chat in real-time</p>
+            </div>
+            <form id="loginForm">
+                <input type="text" id="usernameInput" placeholder="Enter your username" required>
+                <button type="submit">Join Chat</button>
+            </form>
+        </div>
+    </div>
+
+    <!-- Chat Application -->
+    <div id="chatApp" class="chat-app hidden">
+        <!-- Header -->
+        <header class="chat-header">
+            <div class="header-left">
+                <h1>Sirai</h1>
+                <span id="userCount" class="user-count">0 users online</span>
+            </div>
+            <div class="header-right">
+                <span id="currentUser" class="current-user"></span>
+                <button id="logoutBtn" class="logout-btn">Logout</button>
+            </div>
+        </header>
+
+        <div class="chat-container">
+            <!-- Sidebar -->
+            <aside class="sidebar">
+                <div class="sidebar-header">
+                    <h3>Online Users</h3>
+                </div>
+                <div id="usersList" class="users-list"></div>
+            </aside>
+
+            <!-- Main Chat Area -->
+            <main class="chat-main">
+                <div id="messagesContainer" class="messages-container">
+                    <div id="messagesList" class="messages-list"></div>
+                </div>
+                
+                <div id="typingIndicator" class="typing-indicator hidden"></div>
+                
+                <!-- Message Input -->
+                <div class="message-input-container">
+                    <form id="messageForm" class="message-form">
+                        <input type="text" id="messageInput" placeholder="Type your message..." autocomplete="off">
+                        <button type="submit" id="sendBtn">Send</button>
+                    </form>
+                </div>
+            </main>
+        </div>
+    </div>
+
+    <!-- Toast Notifications -->
+    <div id="toastContainer" class="toast-container"></div>
+
+    <!-- Scripts -->
+    <script src="/socket.io/socket.io.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>

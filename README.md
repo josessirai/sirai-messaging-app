@@ -179,6 +179,16 @@ For a live demo that others can access:
    - Find your local IP address
    - Others on the same network can access via `http://YOUR-IP:3000`
 
+3. **Internet deployment (worldwide access):**
+   - **Railway**: Free hosting at railway.app (recommended)
+   - **Render**: Free hosting at render.com
+   - **Vercel**: Free static + serverless hosting
+   - **Heroku**: Popular platform (paid plans)
+
+4. **Quick internet access (testing/demos):**
+   - **ngrok**: Instant tunneling for temporary access
+   - Perfect for showing your app to remote friends/family
+
 ## Contributing
 
 1. Fork the repository

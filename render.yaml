@@ -1,0 +1,13 @@
+services:
+  - type: web
+    name: sirai-messaging-app
+    env: node
+    buildCommand: npm install
+    startCommand: npm start
+    repo: https://github.com/josessirai/sirai-messaging-app.git
+    branch: main
+    envVars:
+      - key: PORT
+        value: 10000
+    scaling:
+      minInstances: 1
