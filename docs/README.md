@@ -13,7 +13,7 @@ This is a demo version of the Sirai messaging application deployed on GitHub Pag
 
 ## Live Demo
 
-🚀 **[Try the live demo here](https://yourusername.github.io/sirai-messaging-app/)**
+🚀 **[Try the live demo here](https://josessirai.github.io/sirai-messaging-app/)**
 
 ## About This Demo
 
